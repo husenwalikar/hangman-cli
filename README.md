@@ -14,7 +14,7 @@ Modern terminal UI • Persistent statistics • Clean MVC architecture
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 <br>
-
+## Video Demo: <https://youtu.be/YXcW8oTRj6Y>
 <img src="assets/AnimationFinal2.gif" alt="Hangman Terminal Edition Demo" width="850">
 
 </div>
